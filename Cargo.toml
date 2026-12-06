@@ -1,0 +1,11 @@
+[package]
+name = "rust-cripto"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+clap = { version = "4", features = ["derive"] }
+hex = "0.4"
+rand = "0.9"
+uuid = { version = "1", features = ["v4", "v7"] }
